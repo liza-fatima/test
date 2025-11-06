@@ -1,0 +1,8 @@
+pipeline{stages{stage{step("build and success"){
+echo"build and succefull"
+}}
+stage{
+step("arithfie integra")
+{
+echo"hello"
+}}}
